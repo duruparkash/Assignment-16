@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Batch 18 Login Project</title>
+    <link rel="stylesheet" href="style.css"> </head>
+<body>
+
+    <div class="nav-buttons">
+        <button onclick="showForm('register')">Go to Login</button>
+        <button onclick="showForm('signin')">Go to Sign Up</button>
+    </div>
+
+    <div id="signForm" style="display: none;">
+        <h2>Create Account</h2>
+        <input id="input1" type="text" placeholder="Email">
+        <input id="input2" type="password" placeholder="Password"> <button onclick="submitButton()">Create Account</button>
+    </div>
+
+    <div id="loginForm" style="display: block;">
+        <h2>Welcome Back</h2>
+        <input id="emaill" type="text" placeholder="Email">
+        <input id="passs" type="password" placeholder="Password"> <button onclick="logInSubmit()">Log In</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
